@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - rapidApiKey
+    properties:
+      rapidApiKey:
+        type: string
+        description: RapidAPI key for Shopee Global E-Commerce, Live & Affiliate API
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/shopee-mcp.mjs'],
+      env: { RAPIDAPI_KEY: config.rapidApiKey }
+    })

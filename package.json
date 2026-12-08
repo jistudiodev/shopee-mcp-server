@@ -1,0 +1,39 @@
+{
+  "name": "shopee-mcp-server",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP Server (stdio JSON-RPC 2.0) for Shopee Global 8-Market Data, Exact Unrounded Sold Count, Live Bags & Affiliate API",
+  "type": "module",
+  "main": "./bin/shopee-mcp.mjs",
+  "exports": {
+    ".": "./bin/shopee-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "configs/",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "shopee",
+    "shopee-api",
+    "claude-desktop",
+    "cursor",
+    "rapidapi"
+  ],
+  "author": "JiStudio <dev@jistudio.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jistudiodev/shopee-mcp-server.git"
+  },
+  "homepage": "https://jistudiodev.github.io/shopee-api/",
+  "bin": {
+    "shopee-mcp-server": "./bin/shopee-mcp.mjs"
+  }
+}

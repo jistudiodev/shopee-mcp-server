@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "shopee-global": {
+      "command": "node",
+      "args": [
+        "/ABS/PATH/TO/shopee-mcp-server/bin/shopee-mcp.mjs"
+      ],
+      "env": {
+        "RAPIDAPI_KEY": "YOUR_RAPIDAPI_KEY"
+      }
+    }
+  }
+}

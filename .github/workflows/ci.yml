@@ -1,0 +1,23 @@
+name: CI Check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Syntax & JSON verification
+        run: |
+          python -m compileall -q .
+          for f in $(find . -name "*.mjs" -o -name "*.js"); do node --check "$f"; done
+          python -c "import glob, json; [json.load(open(p, encoding='utf-8')) for p in glob.glob('**/*.json', recursive=True)]"
