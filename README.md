@@ -12,7 +12,9 @@ Zero-dependency **Model Context Protocol (MCP)** server (`Node.js 18+` over `std
 <a href="https://rapidapi.com/Techssss/api/shopee-e-commerce-live-affiliate-intelligence/playground"><img src="https://api.apify.com/v2/key-value-stores/0J5jsCbmj4kPfyj6H/records/rapid-shopee-cta-v1.png" width="268" height="48" alt="Get Shopee RapidAPI Key →"></a>
 </p>
 
-> Need bulk scheduled CSV/JSON exports? Also available on [Apify Store (`jistudio/shopee-scraper`)](https://apify.com/jistudio/shopee-scraper).
+> **Need bulk scheduled CSV/JSON exports?** Run directly on [Apify Store (`jistudio/shopee-scraper`)](https://apify.com/jistudio/shopee-scraper).
+>
+> **Running 500K–10M+ requests/month (Direct B2B)?** Skip marketplace rate limits & fees — get a dedicated **Cloudflare Edge Worker** with a live `/usage` quota dashboard and custom JSON schema at [jistudiodev.github.io/pricing](https://jistudiodev.github.io/pricing/) or email `johnowenst1@gmail.com`.
 
 ---
 
